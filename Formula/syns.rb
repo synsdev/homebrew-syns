@@ -1,25 +1,25 @@
 class Syns < Formula
   desc "Command-line client for the Syns coordinated multi-agent development platform."
   homepage "https://github.com/synsdev/syns-cli"
-  version "0.3.32"
+  version "0.3.33"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/synsdev/syns-cli/releases/download/v0.3.32/syns-aarch64-apple-darwin.tar.gz"
-      sha256 "70787b1aaca3be7de3b97fb781d5a42ed31c223d101b8173cec063a66ef4419f"
+      url "https://github.com/synsdev/syns-cli/releases/download/v0.3.33/syns-aarch64-apple-darwin.tar.gz"
+      sha256 "9ba90f4a03dfdb6b94e19ee211b179b54be8aed9700d74642f8806a4fd61567d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/synsdev/syns-cli/releases/download/v0.3.32/syns-x86_64-apple-darwin.tar.gz"
-      sha256 "a5ae37e7b679d3edcd9a199408cb3703768aaaf3d0259ec2cfb1bdd5171af8f7"
+      url "https://github.com/synsdev/syns-cli/releases/download/v0.3.33/syns-x86_64-apple-darwin.tar.gz"
+      sha256 "c9e6c90da495765de44b4d94294ea7c007798259c5018f8fb351df95522c3844"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/synsdev/syns-cli/releases/download/v0.3.32/syns-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "dd7dea74290b39706a2b0d1e072e67f9c517bceb3f86282511974dfb4cc55036"
+      url "https://github.com/synsdev/syns-cli/releases/download/v0.3.33/syns-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a1a8d8ab59ab047e80955c8af753ca328e2ae1ef5a8dbb9ea01392778f279d17"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/synsdev/syns-cli/releases/download/v0.3.32/syns-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8544eb2c811358a3e478141ad9c51751bf3acd03570d1c74ed32de66f9aa0c0d"
+      url "https://github.com/synsdev/syns-cli/releases/download/v0.3.33/syns-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2bb0abfd375da5ae59f6927d119400e205f751ba6e7b9a26a5dcd8b99ff28586"
     end
   end
   license "MIT"
